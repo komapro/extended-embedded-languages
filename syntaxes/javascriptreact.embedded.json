@@ -1161,6 +1161,43 @@
               "include": "text.html.markdown"
             }
           ]
+        },
+        {
+          "comment": "Vector Remap Language formatted template strings",
+          "begin": "(?x)\n(/\\*(?i:vrl)\\*/)\n\\s*\n([_\\$[:alpha:]][_\\$[:alnum:]]*)?\n(\\`)",
+          "contentName": "meta.embedded.block.vrl.javascriptreact source.vrl",
+          "end": "`",
+          "beginCaptures": {
+            "1": {
+              "patterns": [
+                {
+                  "include": "source.js.jsx#comment"
+                }
+              ]
+            },
+            "2": {
+              "name": "entity.name.function.tagged-template.js.jsx"
+            },
+            "3": {
+              "name": "string.template.js.jsx punctuation.definition.string.template.begin.js.jsx"
+            }
+          },
+          "endCaptures": {
+            "0": {
+              "name": "string.template.js.jsx punctuation.definition.string.template.end.js.jsx"
+            }
+          },
+          "patterns": [
+            {
+              "include": "#template-substitution-element"
+            },
+            {
+              "include": "#string-character-escape"
+            },
+            {
+              "include": "source.vrl"
+            }
+          ]
         }
       ]
     },
@@ -1908,6 +1945,30 @@
           "patterns": [
             {
               "include": "text.html.markdown"
+            }
+          ]
+        },
+        {
+          "comment": "Vector Remap Language formatted template strings",
+          "begin": "(?x)\n(?i:vrl)\n(\\`)",
+          "contentName": "meta.embedded.block.vrl.javascriptreact source.vrl",
+          "beginCaptures": {
+            "1": {
+              "name": "entity.name.function.tagged-template.js.jsx"
+            },
+            "2": {
+              "name": "string.template.js.jsx punctuation.definition.string.template.begin.js.jsx"
+            }
+          },
+          "end": "`",
+          "endCaptures": {
+            "0": {
+              "name": "string.template.js.jsx punctuation.definition.string.template.end.js.jsx"
+            }
+          },
+          "patterns": [
+            {
+              "include": "source.vrl"
             }
           ]
         }
