@@ -1,7 +1,7 @@
 {
   "name": "extended-embedded-languages",
   "displayName": "Extended Embedded Languages",
-  "publisher": "ruschaaf",
+  "publisher": "komapro",
   "icon": "images/EEL_icon_256.png",
   "description": "Adds syntax highlighting to C++, Go, Javascript, TypesScript, Python, Rust and YAML for strings containing source code. Dozens of languages may be embedded, such as: markup (HTML, LaTeX), query (SQL, GraphQL), data (JSON, YAML), shader (GLSL, WSGL), scripts (Shell, Bat) and many more.",
   "version": "1.3.0",
@@ -20,15 +20,15 @@
     "language"
   ],
   "author": {
-    "name": "ruschaaf",
-    "email": "russ.schaaf@gmail.com",
-    "url": "https://github.com/ruschaaf"
+    "name": "komapro",
+    "email": "matyas@komapro.dev",
+    "url": "https://github.com/komapro"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/ruschaaf/extended-embedded-languages"
+    "url": "https://github.com/komapro/extended-embedded-languages"
   },
-  "homepage": "https://github.com/ruschaaf/extended-embedded-languages",
+  "homepage": "https://github.com/komapro/extended-embedded-languages",
   "contributes": {
     "grammars": [
       {

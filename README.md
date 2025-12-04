@@ -1,4 +1,7 @@
-# Extended Embedded Languages
+# Extended Embedded Languages (Fork)
+
+> [!NOTE]
+> This is a fork of [ruschaaf/extended-embedded-languages](https://github.com/ruschaaf/extended-embedded-languages) with added support for more embedded languages.
 
 Adds syntax highlighting to C++, Go, Javascript, TypeScript, Python,
 Rust, PowerShell, YAML, TOML and Nix for strings containing source code.
