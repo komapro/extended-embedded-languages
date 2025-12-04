@@ -203,6 +203,7 @@ signal which language you are using.
 | x86 and x64 assembly   | x64, x86_64, x64             | `;x86`, `;x86_64`, `;x64`                      |
 | XML                    | xml                          | `<?xml`, `<? xml`, `<!--xml`                   |
 | YAML                   | yaml                         | `#yaml`                                        |
+| Vector Remap Language  | vrl                          | `#vrl`                                         |
 
 
 [^1]: JSON does not support comments, so there is no way to indicate a

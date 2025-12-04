@@ -370,5 +370,17 @@
       "\t$0",
       ""
     ]
+  },
+  "Vector Remap Language code block (string)": {
+    "scope": "powershell",
+    "prefix": [
+      "vrl"
+    ],
+    "description": "Insert a Vector Remap Language code block string",
+    "body": [
+      "<#vrl#> @\"",
+      "\t$0",
+      ""
+    ]
   }
 }

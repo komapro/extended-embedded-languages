@@ -671,6 +671,28 @@
               "name": "punctuation.definition.string.end.toml"
             }
           }
+        },
+        {
+          "comment": "Vector Remap Language-formatted triple-quoted strings",
+          "name": "string.quoted.multi.embedded.toml",
+          "begin": "(?x)\n(''') \n(?= (?i:\\#vrl) \\b )",
+          "end": "(\\1)",
+          "contentName": "meta.embedded.block.vrl.toml source.vrl",
+          "patterns": [
+            {
+              "include": "source.vrl"
+            }
+          ],
+          "beginCaptures": {
+            "1": {
+              "name": "punctuation.definition.string.begin.toml"
+            }
+          },
+          "endCaptures": {
+            "1": {
+              "name": "punctuation.definition.string.end.toml"
+            }
+          }
         }
       ]
     }

@@ -786,6 +786,31 @@
               "name": "punctuation.definition.string.other.end.nix"
             }
           }
+        },
+        {
+          "comment": "Vector Remap Language-formatted strings",
+          "begin": "(/\\*(?i:vrl)\\*/)\\s*(\\'\\')",
+          "end": "\\'\\'(?!\\$|\\'|\\\\.)",
+          "contentName": "meta.embedded.block.vrl.nix source.vrl",
+          "patterns": [
+            {
+              "include": "source.vrl"
+            }
+          ],
+          "name": "string.quoted.other.nix",
+          "beginCaptures": {
+            "1": {
+              "name": "comment.block.nix"
+            },
+            "2": {
+              "name": "punctuation.definition.string.other.start.nix"
+            }
+          },
+          "endCaptures": {
+            "0": {
+              "name": "punctuation.definition.string.other.end.nix"
+            }
+          }
         }
       ]
     }

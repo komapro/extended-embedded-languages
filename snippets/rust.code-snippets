@@ -370,5 +370,17 @@
       "\t$0",
       "\"#"
     ]
+  },
+  "Vector Remap Language code block (string)": {
+    "scope": "rust",
+    "prefix": [
+      "vrl"
+    ],
+    "description": "Insert a Vector Remap Language code block string",
+    "body": [
+      "/*vrl*/ r#\"",
+      "\t$0",
+      "\"#"
+    ]
   }
 }

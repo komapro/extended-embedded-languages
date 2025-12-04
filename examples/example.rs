@@ -463,5 +463,29 @@ This is a (paragraph)[http://example.com] of text in **bold** and *italic*.
 "#;
 
 
+//////////////////////////////////////////////////////////////////////
+// Vector Remap Language Example
+let vrl_string = /*vrl*/ r#"
+# Simple VRL example
+. = parse_json!(.message)
+
+# Add timestamp
+.processed_at = now()
+
+# Transform log level
+.level = upcase(.level)
+
+# Conditional processing
+if contains(.message, "error") {
+    .severity = "high"
+    log("High severity event detected", level: "warn")
+}
+
+# Clean up
+del(.temp_field)
+
+"#;
+
+
 
 }
