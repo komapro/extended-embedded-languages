@@ -18,7 +18,7 @@ export function buildTomlSyntax(hostSpec, embeddedSpecs) {
             // capture group to ('''|""") to match multiline basic
             // strings too
             'begin': String.raw`(?x)
-(''') 
+('''|""") 
 (?= (?i:${embedded.comment_choice_re}) \b )`,
             'end': String.raw`(\1)`,
             'contentName': `meta.embedded.block.${embedded.vsname}.${hostSpec.vsname} ${embedded.root_scope}`,
